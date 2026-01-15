@@ -1,4 +1,4 @@
-# LightMultiNet
-Source code for LightMultiNet
+# LightEpiNet
+Source code for LightEpiNet
 
 Code will be uploaded on acceptance of the paper.+
